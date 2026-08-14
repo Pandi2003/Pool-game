@@ -1,0 +1,44 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Memory captures
+[Mm]emoryCaptures/
+
+# Asset meta data should only be ignored when not using .meta files
+# *.pidb.meta
+# *.pdb.meta
+
+# Unity3D generated files
+sysinfo.txt
+
+# IDE
+.vs/
+.idea/
+.vscode/
+
+# Visual Studio / Rider
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# Builds
+*.apk
+*.aab
+*.exe
+*.app
+*.unitypackage
+
+# Crash reports
+sysinfo.txt
